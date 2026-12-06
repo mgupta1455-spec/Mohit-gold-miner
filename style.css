@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #1d1410;
+  color: #f5e6c8;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 16px;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 800px;
+  text-align: center;
+}
+
+h1 {
+  color: #ffd34d;
+  font-size: 2rem;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  text-shadow: 2px 2px 0 #7a4b12;
+}
+
+.game-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3; /* matches the 800x600 canvas */
+  border: 4px solid #7a4b12;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  touch-action: manipulation; /* avoid double-tap zoom on phones */
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.panel {
+  background: #3b2616;
+  border: 3px solid #ffd34d;
+  border-radius: 12px;
+  padding: 24px 28px;
+  max-width: 90%;
+}
+
+.panel h2 {
+  color: #ffd34d;
+  margin-bottom: 12px;
+  font-size: 1.8rem;
+}
+
+.panel p {
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+button {
+  background: #ffd34d;
+  color: #3b2616;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ffe48a;
+}
+
+kbd {
+  background: #5a3a20;
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-family: monospace;
+}
+
+.help {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 500px) {
+  h1 { font-size: 1.5rem; }
+  .panel { padding: 16px; }
+  .panel h2 { font-size: 1.3rem; }
+  .panel p { font-size: 0.9rem; }
+}
